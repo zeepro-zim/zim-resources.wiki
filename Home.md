@@ -2,7 +2,7 @@ Here are pointers to the most popular Zeepro Zim resources.
 
 # The Proprietary Cartridges
 The Zeepro Zim checks for proprietary filament cartridges, but it's not hard to bypass. Unplugging the limit switch near the bottom filament drive motor will avoid the printer complaining that filament is missing, but it still expects to read information from the RFID tag in the cartridges.  The simplest way is to leave at least the bottom plate from a cartridge (containing the RFID tag) in contact with the YET-MF2 MiFare reader.
-Even if you do this, you will need to update the information on the card using the following pages:
+Even if you do this, you will need to update the information on the tag using the following pages:
 - `http://[yourZimIPAddress]/cartridge/left` - Left cartridge RFID update page
 - `http://[yourZimIPAddress]/cartridge/right` - Right cartridge RFID update page 
 
