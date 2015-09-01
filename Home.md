@@ -1,13 +1,27 @@
 Here are pointers to the most popular Zeepro Zim resources.
 
+# The Proprietary Cartridges
+The Zeepro Zim checks for proprietary filament cartridges, but it's not hard to bypass. Unplugging the limit switch near the bottom filament drive motor will avoid the printer complaining that filament is missing, but it still expects to read information from the RFID tag in the cartridges.  The simplest way is to leave at least the bottom plate from a cartridge (containing the RFID tag) in contact with the YET-MF2 MiFare reader.
+Even if you do this, you will need to update the information on the card using the following pages:
+- `http://[yourZimIPAddress]/cartridge/left` - Left cartridge RFID update page
+- `http://[yourZimIPAddress]/cartridge/right` - Right cartridge RFID update page 
+
+Finally, there are several filament spool holders you can print out from [Thingiverse](http://www.thingiverse.com/search?q=zim+spool&sa=).
+
+If you're not replacing ZeeproShare, you may want to build a cartridge emulator so that you don't have to keep going to the internal web page to update the filament details when using third-party filament reels.  User jpodius has designed a, Arduino-based [cartridge emulator](http://zeeproforums.technobly.com/t/zim-rfid-emulator/242), and the [Arduino software](https://github.com/jpodius/Zim-Emu) for it is hosted here on GitHub.
+
 # The Onboard Print Server
 ZeeproShare is the onboard print server running on the Allwinner A10-based CubieBoard on the left side of the printer's base.
 Zeeproshare is buggy and limited and has some dependencies on Zeepro cloud services that are beginning to go offline.  ZeeproShare is published on Github, but it's mostly useful for reference.
-The most popular approach to replacing the print server is using OctoPrint, an open-source and well-supported project that has many of the same features.  The easiest way to do this is to completely replace the CubieBoard with a Raspberry Pi running a preconfigured OctoPrint server. 
+The most popular approach to replacing the print server is using OctoPrint, an open-source and well-supported project that has many of the same features.  The easiest way to do this is to completely replace the CubieBoard with a Raspberry Pi running [OctoPi](https://github.com/guysoft/OctoPi), a preconfigured OctoPrint server. 
 Joe Doubek has posted a [tutorial](https://youtu.be/oa5vwvJ2eY4) on setting this up.
 
 # The Onboard Controller
-The onboard controller is a Marlin/Ramps board with slight customizations.  Zeepro has published their Marlin on GitHub, and user jpodius has an updated fork.
+The onboard controller is a Marlin/Ramps board with slight customizations.  Zeepro has [published](https://github.com/Zeepro/marlin-zeepro) their Marlin on GitHub, and user jpodius has an [updated fork](https://github.com/jpodius/marlin-zeepro).  The fork currently has the RFID stuff removed and a few bug fixes and optimizations.
 
-Presets for Printing Software
-Simplify3D
+
+# Presets for Printing Software
+- Simplify3D
+- Slic3r
+- OctoPi
+- Cura
