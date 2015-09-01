@@ -8,12 +8,12 @@ Even if you do this, you will need to update the information on the tag using th
 
 Finally, there are several filament spool holders you can print out from [Thingiverse](http://www.thingiverse.com/search?q=zim+spool&sa=).
 
-If you're not replacing ZeeproShare, you may want to build a cartridge emulator so that you don't have to keep going to the internal web page to update the filament details when using third-party filament reels.  User jpodius has designed a, Arduino-based [cartridge emulator](http://zeeproforums.technobly.com/t/zim-rfid-emulator/242), and the [Arduino software](https://github.com/jpodius/Zim-Emu) for it is hosted here on GitHub.
+If you're not replacing ZeeproShare, you may want to build a cartridge emulator so that you don't have to keep going to the internal web page to update the filament details when using third-party filament reels.  User jpodius has designed an Arduino-based [cartridge emulator](http://zeeproforums.technobly.com/t/zim-rfid-emulator/242), and the [Arduino software](/jpodius/Zim-Emu) for it is hosted here on GitHub.
 
 # The Onboard Print Server
 ZeeproShare is the onboard print server running on the Allwinner A10-based CubieBoard on the left side of the printer's base.
-Zeeproshare is buggy and limited and has some dependencies on Zeepro cloud services that are beginning to go offline.  ZeeproShare is published on Github, but it's mostly useful for reference.
-The most popular approach to replacing the print server is using OctoPrint, an open-source and well-supported project that has many of the same features.  The easiest way to do this is to completely replace the CubieBoard with a Raspberry Pi running [OctoPi](https://github.com/guysoft/OctoPi), a preconfigured OctoPrint server. 
+Zeeproshare is buggy and limited and has some dependencies on Zeepro cloud services that are beginning to go offline.  ZeeproShare is [published](/Zeepro/zeeproshare) on Github, but it's mostly useful for reference.
+The most popular approach to replacing the print server is using OctoPrint, an open-source and well-supported project that has many of the same features.  The easiest way to do this is to completely replace the CubieBoard with a Raspberry Pi running [OctoPi](/guysoft/OctoPi), a preconfigured OctoPrint server. 
 Joe Doubek has posted a [tutorial](https://youtu.be/oa5vwvJ2eY4) on setting this up.
 
 # The Onboard Controller
