@@ -19,9 +19,18 @@ Joe Doubek has posted a [tutorial](https://youtu.be/oa5vwvJ2eY4) on setting this
 # The Onboard Controller
 The onboard controller is a Marlin/Ramps board with slight customizations.  Zeepro has [published](https://github.com/Zeepro/marlin-zeepro) their Marlin on GitHub, and user jpodius has an [updated fork](https://github.com/jpodius/marlin-zeepro).  The fork currently has the RFID stuff removed and a few bug fixes and optimizations.
 
+# The Zeepro Hotend (Heating Block and Nozzle)
+
+The stock Zim nozzle is no longer available for replacement; it was only available from one Chinese manufacturer who has since discontinued it. It screws into the stock heater block using British Standard Brass (26tpi) ½" threading. While the published nozzle diameter spec shows 0.35mm (and the [default Slic3r settings] (http://zeeproforums.technobly.com/t/good-prints-and-settings/235) use this figure), Zeepro Forums user [Insomnia](http://zeeproforums.technobly.com/users/insomnia/activity) reports that it's actually .4mm.
+
+The heating block is a custom part that fits the ½" BSB threading.
+
+A replacement heating block that fits a standard 6mm nozzle was created by Insomnia and is (usually) available on [3dprintermods.com](http://www.3dprintermods.com), with a 6mm/.4mm nozzle.  For more information see the [relevant thread](http://zeeproforums.technobly.com/t/custom-hot-ends-for-the-zim/) on the Zeepro Forums.
 
 # Presets for Printing Software
 - Simplify3D
 - Slic3r
 - OctoPi
 - Cura
+- MatterControl
+- Photoshop
